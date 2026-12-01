@@ -1,7 +1,5 @@
 package UD01.Examenes;
 
-package mascotavirtual;
-
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;

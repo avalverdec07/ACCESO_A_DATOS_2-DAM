@@ -20,8 +20,8 @@ public class GestionJSONJackson {
                 List.of("Acceso a Datos", "Programación Multimedia")
         );
 
-        System.out.println("--- INICIANDO ESCRITURA DE JSON ---");
-        escribirJSON(laura);
+        //System.out.println("--- INICIANDO ESCRITURA DE JSON ---");
+        //escribirJSON(laura);
 
         System.out.println("\n--- INICIANDO LECTURA DE JSON ---");
         Alumno alumnoRecuperado = leerJSON();
